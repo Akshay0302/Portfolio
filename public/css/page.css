@@ -142,3 +142,8 @@ body.hbmw .d2o,body.hbmw .d2r,body.hbmw .t35,body.hbmw .t38,body.hbmw .p2l,body.
 [data-theme=dark] .pp-note p{color:#999}
 @media (max-width:1439.98px){.pp-note{grid-template-columns:1fr;row-gap:20px;margin-top:8px}.pp-note h3{font-size:24px;line-height:30px}.pp-note p{grid-column:auto}}
 @media (max-width:767.98px){.pp-note{grid-template-columns:1fr;row-gap:12px;margin-top:16px}.pp-note h3{font-size:24px;line-height:30px}.pp-note p{font-size:17px;line-height:22px;letter-spacing:-.6px}}
+
+/* Park+ car servicing: Impact image must always show at full width */
+div:has(>div>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important}
+div:has(>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){display:block!important;width:100%!important;max-width:100%!important;height:auto!important}
+img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]{display:block;width:100%!important;max-width:100%!important;height:auto!important}
