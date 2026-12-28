@@ -147,3 +147,12 @@ body.hbmw .d2o,body.hbmw .d2r,body.hbmw .t35,body.hbmw .t38,body.hbmw .p2l,body.
 div:has(>div>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){width:100%!important;max-width:100%!important;height:auto!important;min-height:0!important;overflow:visible!important}
 div:has(>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){display:block!important;width:100%!important;max-width:100%!important;height:auto!important}
 img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]{display:block;width:100%!important;max-width:100%!important;height:auto!important}
+div:has(>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){position:relative!important;inset:auto!important}
+.d1h,.t1i,.p1m{overflow:visible!important;height:auto!important}
+/* Impact image has transparent shadow margins: widen it so the purple cards line up with the page padding */
+div:has(>div>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]),div:has(>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){width:100%!important;max-width:100%!important}
+img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]{width:104.9%!important;max-width:none!important;padding:0!important;margin-left:-2.4%!important;margin-top:-2.7%!important;margin-bottom:-2.7%!important}
+.d1h,.t1i,.p1m{width:100%!important;max-width:100%!important;align-self:stretch!important}
+div:has(>div>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]),div:has(>img[src*="TUyZTDUQHhFcACaK9wuNsbZQQD0"]){padding:0!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box}
+
+.cs-v{overflow-x:clip}
